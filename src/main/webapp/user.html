@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>user page</title>
+
+<style>
+	*
+	{
+		margin: 0;
+		padding:0;
+		box-sizing:border-box;
+	}
+	
+	nav
+	{
+		margin-top:20px;
+		list-style-type:none;
+		border:1px solid black;
+	}
+	
+	nav li
+	{
+		display:inline-block;
+		border:1px solid black;
+		width:179px;
+		text-align:center;
+		padding:5px 10px;
+		background:green;
+		transition:All 2s ease 1s;
+	}
+	
+	nav li:hover
+	{
+		background:white;
+	}
+	
+	
+	nav li a
+	{
+		text-decoration:none;
+		color:white;
+	}
+	
+	nav li a:hover
+	{
+		color:green;
+	}
+	
+	form
+	{
+		border:1px solid black;
+		width:100%;
+		max-width:300px;
+		margin:20px auto;
+		padding:5px;
+	}
+	
+	form h2
+	{
+		text-align:center;
+		margin-bottom:8px;
+	}
+	
+	input[type="text"],input[type="submit"]
+	{
+		margin:4px 0px;
+		width:100%;
+		padding:2px 5px;
+	}
+	
+
+</style>
+
+<script>
+	function showForm(formId)
+	{
+		var forms = document.getElementsByTagName("form");
+		
+		for(var i=0; i<forms.length;i++)
+			{
+				forms[i].style.display = "none";
+			}
+		var form = document.getElementById(formId);
+		form.style.display="block";	
+	}
+	
+</script>
+
+</head>
+<body>
+		
+		<nav>
+		
+			<ul>
+				<li><a href="#" onclick="showForm('insert_account_form');">Create Account</a></li>
+				<li><a href="#" onclick="showForm('withdraw_form');">withdraw</a></li>
+				<li><a href="#" onclick="showForm('deposit_form');">deposit</a></li>
+				<li><a href="#" onclick="showForm('display_form');">Check Balance</a></li>
+				<li><a href="#" onclick="showForm('update_form');">Update Name</a></li>
+				<li><a href="#"  onclick="showForm('transfer_form');">Money Transfer</a></li>
+				<li><a href="./Logout">Logout</a></li>
+			</ul>
+			
+		</nav>
+		
+		<form id="insert_account_form" action="CreateAccount" method="post" style="display:none">
+			<h2>Create Account</h2>
+			Enter Account Number : <input type="text" id="accountNumber" name="accountNumber" required><br/>
+			Enter Name : <input type="text" id="accountName" name="accountName" required><br/>
+			Enter Balance : <input type="text" id="balance" name="balance" required><br/>
+			<input type="submit" value="Create Account">
+		</form>
+		
+		<form id="withdraw_form" action="Withdraw" method="post" style="display:none">
+			<h2>Withdraw</h2>
+			Enter Account Number : <input type="text" id="accountNumber" name="accountNumber" required><br/>
+			Enter Withdraw Amount : <input type="text" id="amount" name="Withdraw" required><br/>
+			<input type="submit" value="Withdraw">
+		</form>
+		
+		<form id="deposit_form" action="Deposit" method="post" style="display:none">
+			<h2>Deposit</h2>
+			Enter Account Number : <input type="text" id="accountNumber" name="accountNumber" required><br/>
+			Enter Deposit Amount : <input type="text" id="amount" name="deposit" required><br/>
+			<input type="submit" value="Deposit">
+		</form>
+		
+		<form id="display_form" action="Display" method="post" style="display:none">
+			<h2>Display Account Balance</h2>
+			Enter Account Number : <input type="text" id="accountNumber" name="accountNumber" required><br/>
+			<input type="submit" value="Display Amount">
+		</form>
+		
+		<form id="update_form" action="Update" method="get" style="display:none">
+			<h2>Update Form</h2>
+			Enter Account Number : <input type="text" id="accountNumber" name="accountNumber" required><br/>
+			<input type="submit" value="Update Details">
+		</form>
+		
+		<form id="transfer_form" action="Transfer" method="get" style="display:none">
+			<h2>Transfer Form</h2>
+			Enter Source Account Number : <input type="text" id="accountNumber1" name="accountNumber1" required><br/>
+			Enter Transfer amount: <input type="text" id="amount" name="amount" required><br/>
+			<input type="submit" value="Transfer Details">
+		</form>
+		
+		
+		
+</body>
+</html>

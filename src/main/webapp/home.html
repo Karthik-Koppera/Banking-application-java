@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Digital Banking</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+    }
+
+    header {
+        background: green;
+        color: white;
+        padding: 15px 0;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    header h1 {
+        margin-bottom: 10px;
+    }
+
+    .nav {
+        list-style-type: none;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav li {
+        margin: 0 10px;
+    }
+
+    .nav li a {
+        text-decoration: none;
+        color: white;
+        padding: 8px 15px;
+        display: block;
+        transition: 0.3s;
+    }
+
+    .nav li a:hover {
+        background: white;
+        color: green;
+        border-radius: 5px;
+    }
+
+    section {
+        padding: 50px 20px;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    section h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: green;
+    }
+
+    form {
+        border: 1px solid black;
+        padding: 20px;
+        max-width: 400px;
+        margin: 0 auto;
+        background: #f9f9f9;
+        border-radius: 5px;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    td {
+        padding: 10px;
+    } 
+
+    input[type="text"], input[type="password"] {
+        width: 100%;
+        padding: 5px;
+    }
+
+    .sub {
+        padding: 5px 15px;
+        background: green;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+        transition: 0.3s;
+    }
+
+    .sub:hover {
+        background: darkgreen;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    ul.services-list {
+        list-style: disc inside;
+    }
+
+    ul.services-list li {
+        margin: 10px 0;
+    }
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Welcome to Digital Banking</h1>
+    <ul class="nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#branches">Our Branches</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+</header>
+
+<!-- Home Section -->
+<section id="home">
+    <h2>Home</h2>
+    <p>Welcome to Digital Banking, your trusted partner for secure and fast online banking.  
+    We provide easy access to your accounts, loans, credit cards, and many other services at your fingertips.</p>
+</section>
+
+<!-- About Us Section -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>Digital Banking is committed to delivering innovative banking solutions that are secure, reliable, and customer-friendly.  
+    Our goal is to empower you with the tools to manage your finances efficiently from anywhere.</p>
+</section>
+
+<!-- Our Branches Section -->
+<section id="branches">
+    <h2>Our Branches</h2>
+    <p>We have branches in several major cities:</p>
+    <ul>
+        <li>Hyderabad</li>
+        <li>Bangalore</li>
+        <li>Mumbai</li>
+        <li>Delhi</li>
+    </ul>
+    <p>Visit your nearest branch for personalized services or assistance.</p>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+    <h2>Services</h2>
+    <p>We offer a variety of banking services:</p>
+    <ul class="services-list">
+        <li><a href="#">Open Account</a></li>
+        <li><a href="#">Check Balance</a></li>
+        <li><a href="#">Deposit Money</a></li>
+        <li><a href="#">Withdraw Money</a></li>
+        <li><a href="#">Fund Transfer</a></li>
+        <li><a href="#">Credit Card Services</a></li>
+        <li><a href="#">Loan Applications</a></li>
+    </ul>
+    <p>Note: Actual account transactions require login.</p>
+</section>
+
+
+</body>
+</html>
